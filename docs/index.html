@@ -1,5 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="utf-8"><title>MoCo Crash Hotspots</title></head>
-<body><h1>MoCo Crash Hotspots — coming soon</h1></body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Montgomery County Crash Hotspots</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Montgomery County Crash Hotspots</h1>
+    <p id="data-date">Loading data…</p>
+    <button id="about-btn">About</button>
+  </header>
+  <main>
+    <div id="map"></div>
+    <aside id="side">
+      <h2>Places with the most crashes</h2>
+      <p class="hint">Places with the most crashes first, with crashes per year. Click one to see it on the map.</p>
+      <ol id="list"></ol>
+    </aside>
+  </main>
+  <dialog id="about">
+    <h2>About this map</h2>
+    <p>Shaded areas are places where reported injury, fatal, pedestrian or bike crashes cluster together, found with a clustering algorithm (HDBSCAN) over the last 36 months of data.</p>
+    <p>Shading shows where crashes concentrate, not how dangerous a road is for each driver: busy roads have more crashes partly because they carry more traffic.</p>
+    <p>"Stands out here" compares the conditions of crashes in a cluster with the county average. "Rising" means the last 12 months are well above the cluster's usual level (a statistical test, not a forecast).</p>
+    <p>Data: Montgomery County Open Data, Crash Reporting – Incidents Data. These are preliminary police reports for county and local roads; interstates are likely under-counted. Not for legal, insurance or navigation use.</p>
+    <p>Map tiles © OpenStreetMap contributors.</p>
+    <button id="about-close">Close</button>
+  </dialog>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
 </html>

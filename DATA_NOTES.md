@@ -204,3 +204,28 @@ pedbike: 2018 crashes
 
 - Loosened the width target from 100–400 m to under about 500 m, since a
   450–500 m stretch of a major road is a meaningful corridor hotspot.
+
+  - The above are captured within the SETTINGS line in cluster.py. 
+
+
+### Running cluster.py
+- Injury/fatal: 9,985 crashes -> 152 hotspots, 3 flagged Rising.
+- Pedestrian/bike: 2,018 crashes -> 34 hotspots, 1 flagged Rising.
+- All clusters within 1,200 m also passed the minimum-crash and 2-of-3-years rules.
+- Rising is rare (about 2–3% of hotspots).  (Find usual level of the 2 years before, ignore random chance w/ Poisson distribution.  Then if the last 12 months are above that random chance limit AND the rise is at least 4 crashes above the usual level, then the spot is rising for whatever reason.  It may return to normal imminently, though.)
+
+Results: 
+
+ 13.3/yr  Georgia Ave, Aspen Hill Rd                    Pedestrian or bike: 2.3× the county rate
+
+pedbike: 34 clusters, 1 rising
+    9.3/yr  Maryland Ave, Rockville Pike                  Rain or snow: 2.6× the county rate; Wet or icy road: 2.3× the county rate
+    8.0/yr  Rockville Pike, Thompson Ave                  Darkness: 1.5× the county rate
+    7.3/yr  Georgia Ave, Silver Spring Ave                
+    6.0/yr  Georgia Ave, Aspen Hill Rd                    
+    5.7/yr  Aspen Hill Rd, Connecticut Ave                
+    5.3/yr  Halpine Rd, Congressional La                  
+    5.3/yr  Georgia Ave, Colesville Rd                    
+    5.0/yr  Great Seneca Hwy, Center Point Way            Weekend: 1.8× the county rate
+    5.0/yr  16th St, W Falkland La                        
+    5.0/yr  Shorefield Rd, Georgia Ave          

@@ -1,0 +1,29 @@
+{
+ "run": "2026-12-10T03:15",
+ "data_from": "2023-12-02",
+ "data_to": "2026-12-01",
+ "settings": {
+  "injury": {
+   "min_cluster_size": 15,
+   "min_samples": 10,
+   "max_cluster_size": 150
+  },
+  "pedbike": {
+   "min_cluster_size": 8,
+   "min_samples": 8,
+   "max_cluster_size": 60
+  }
+ },
+ "layers": {
+  "injury": {
+   "crashes": 9985,
+   "clusters": 152,
+   "rising": 3
+  },
+  "pedbike": {
+   "crashes": 2018,
+   "clusters": 34,
+   "rising": 1
+  }
+ }
+}

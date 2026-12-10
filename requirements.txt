@@ -1,0 +1,9 @@
+pandas
+pyarrow
+geopandas
+shapely
+scikit-learn
+scipy
+requests
+matplotlib
+jupyter

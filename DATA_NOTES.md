@@ -165,3 +165,42 @@ crash_date_time
 - collision_type contains LEFT / RIGHT / ANGLE? Yes
 
 ### All of the columns have two alternate spellings, so there's a different standard of reporting - for example "RAINING" and "Rain", or "DARK LIGHTS ON" and "Dark - Lighted".  
+
+### Tuning (tune.py)
+injury: 9985 crashes
+  size 12, samples  5:  248 clusters,  52% clustered, median width  411 m,  237 within 1,200 m
+  size 12, samples 10:  206 clusters,  44% clustered, median width  406 m,  198 within 1,200 m
+  size 15, samples 10:  165 clusters,  41% clustered, median width  456 m,  152 within 1,200 m
+  size 20, samples 10:  116 clusters,  36% clustered, median width  582 m,   98 within 1,200 m
+  size 20, samples 15:  109 clusters,  34% clustered, median width  597 m,   92 within 1,200 m
+
+pedbike: 2018 crashes
+  size  6, samples  3:  104 clusters,  49% clustered, median width  555 m,   91 within 1,200 m
+  size  6, samples  6:   78 clusters,  39% clustered, median width  509 m,   73 within 1,200 m
+  size  8, samples  6:   50 clusters,  33% clustered, median width  645 m,   45 within 1,200 m
+  size  8, samples  8:   39 clusters,  25% clustered, median width  524 m,   34 within 1,200 m
+
+- Chose injury 15/10 (min_cluster_size 15, min_samples 10): 152 clusters within
+  1,200 m, median width 456 m, 41% of 9,985 crashes clustered. Rejected 12/5
+  (237 clusters, too many) and 20/10 (median 582 m, too wide).
+
+- Chose ped/bike 8/8: 34 clusters within 1,200 m, median width 524 m, 25% of
+  2,018 crashes clustered. Picked for stronger evidence per cluster (at least
+  8 crashes in 3 years) over 6/6 (73 clusters, weaker evidence each).
+
+- Added min_samples tuning: raising it removed loose groups without widening
+  clusters, whereas raising min_cluster_size alone made clusters much wider.
+
+- Drop clusters wider than 1,200 m as too spread out to call a hotspot. The
+  tuning picture showed these were mostly loose rural groups.
+
+- Split clusters wider than 800 m once, at a finer setting, if they have at
+  least twice the minimum number of crashes (unchanged from plan).
+
+- Keep only clusters with crashes in at least 2 of the 3 years, and at least as
+  many crashes as min_cluster_size (15 injury, 8 ped/bike).
+
+- max_cluster_size kept at 150 (injury) and 60 (ped/bike).
+
+- Loosened the width target from 100–400 m to under about 500 m, since a
+  450–500 m stretch of a major road is a meaningful corridor hotspot.

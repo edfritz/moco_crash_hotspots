@@ -156,3 +156,12 @@ crash_date_time
 - About 3,000 injury and 35–40 fatal crashes a year; 6,000–7,600 property-damage crashes
 - 2020–2021 are lower (pandemic traffic); 2026 is nearly a full year
 - Non-motorist crashes: about 6% of all crashes
+
+### Words the profile factors rely on
+- light contains DARK?                         Yes
+- weather contains RAIN / SNOW / SLEET?        Yes
+- surface_condition contains WET / ICE / SNOW? Yes
+- collision_type contains REAR?                Yes
+- collision_type contains LEFT / RIGHT / ANGLE? Yes
+
+### All of the columns have two alternate spellings, so there's a different standard of reporting - for example "RAINING" and "Rain", or "DARK LIGHTS ON" and "Dark - Lighted".  

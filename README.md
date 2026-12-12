@@ -5,7 +5,7 @@ Montgomery County, Maryland, and indicates which of those clusters *might* be ge
 
 **See the map:** https://edfritz.github.io/moco_crash_hotspots/
 
-**Read the initial report (Regis University)** https://github.com/edfritz/moco_crash_hotspots/blob/main/docs/Edison%20Fritz%20-%20Case%20Study%20Report%20MSDS-688%20AI.pdf
+**Read the project report (Regis University):** https://github.com/edfritz/moco_crash_hotspots/blob/main/docs/Edison%20Fritz%20-%20Case%20Study%20Report%20MSDS-688%20AI.pdf
 
 ---
 ## Thanks to 

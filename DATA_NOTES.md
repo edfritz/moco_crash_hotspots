@@ -6,8 +6,6 @@ Rows in file: 127763
 
 report_number, local_case_number, agency_name, acrs_report_type, crash_date_time, hit_run, route_type, lane_direction, lane_type, number_of_lanes, direction, distance, distance_unit, road_grade, road_name, cross_street_name, off_road_description, municipality, related_non_motorist, at_fault, collision_type, weather, surface_condition, light, traffic_control, driver_substance_abuse, non_motorist_substance_abuse, first_harmful_event, second_harmful_event, junction, intersection_type, road_alignment, road_condition, road_division, latitude, longitude, location
 
-## Expected columns that are MISSING: none
-
 ## Values of acrs_report_type
 
 acrs_report_type

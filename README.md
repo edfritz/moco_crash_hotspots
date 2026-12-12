@@ -116,7 +116,7 @@ More detail on every decision is in [`DATA_NOTES.md`](DATA_NOTES.md).
 | --- | --- |
 | `docs/` | The website (GitHub Pages publishes this folder) |
 | `docs/index.html`, `docs/style.css`, `docs/app.js` | The page, its look, and the map logic |
-| `docs/data/` | The hotspot map files and `meta.json` (data dates and settings) |
+| `docs/data/` | The hotspot map files, `meta.json` (data dates + settings), and .PDF report |
 | `pipeline/explore_static.py` | Prints a quick summary of the raw data |
 | `pipeline/clean_static.py` | Cleans the raw data and checks it for problems |
 | `pipeline/tune.py` | Compares clustering settings (used once, when choosing settings) |

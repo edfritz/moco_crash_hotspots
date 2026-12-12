@@ -4,12 +4,14 @@ A public map that shows where serious traffic crashes cluster in
 Montgomery County, Maryland, and indicates which of those clusters *might* be getting worse.
 
 **See the map:** https://edfritz.github.io/moco_crash_hotspots/
-**Read the initial report (Regis University, MSDS-688 AI, Dr. Ghulam Mujtaba)** https://github.com/edfritz/moco_crash_hotspots/blob/main/docs/Edison%20Fritz%20-%20Case%20Study%20Report%20MSDS-688%20AI.pdf
+
+**Read the initial report (Regis University)** https://github.com/edfritz/moco_crash_hotspots/blob/main/docs/Edison%20Fritz%20-%20Case%20Study%20Report%20MSDS-688%20AI.pdf
 
 ---
 ## Thanks to 
 
 **Regis MSDS**:  https://www.regis.edu/academics/majors-and-programs/graduate/data-science-ms
+
 **Dr. Mujtaba**:  https://github.com/iamgmujtaba
 
 ---
